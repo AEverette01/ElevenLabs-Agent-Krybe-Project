@@ -52,9 +52,8 @@ The conversation is driven by sub-agent nodes in an agent workflow, each with on
 
 If there is no need, or the caller isn't interested, Hannah closes politely without pushing.
 
-## Repository layout (suggested)
 
-Safety Guardrails includeds the following: 
+Safety Guardrails include the following: 
 Focus: Keeps the agent focused on its defined goal and system instructions, preventing it from drifting into unintended behavior or off-topic discussions. Enabled 
 Manipulation: Blocks attempts to bypass or override system instructions. Enabled 
 Synthetic Voice: Detects when the caller is using an AI-generated voice so you can configure how the agent responds.
